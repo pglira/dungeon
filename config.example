@@ -1,0 +1,13 @@
+# dungeon config — copy to ~/.config/dungeon/config
+# Lines starting with # are ignored.
+
+background    = #292b2c
+text          = #eeeeec
+highlight     = #0074a6
+font          = PragmataPro
+
+# Sizing
+width         = 380
+row_height    = 22
+peek_height   = 2
+hide_delay_ms = 250
