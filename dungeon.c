@@ -288,7 +288,7 @@ static void add_arg(const char *arg) {
         GFile *gf = g_file_new_for_commandline_arg(arg);
         e->uri = g_file_get_uri(gf);
         e->path = g_file_get_path(gf);
-        e->label = e->path ? g_path_get_basename(e->path) : g_strdup(arg);
+        e->label = e->path ? g_strdup(e->path) : g_strdup(arg);
         g_object_unref(gf);
     }
     entry_count++;
